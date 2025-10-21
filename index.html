@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五目並べ - Gomoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五目並べ</h1>
+        <div class="game-info">
+            <div class="current-player">
+                現在のプレイヤー: <span id="current-player" class="player-yellow">黄色</span>
+            </div>
+            <div class="score">
+                <div>黄色: <span id="yellow-score">0</span></div>
+                <div>緑: <span id="green-score">0</span></div>
+            </div>
+        </div>
+        <div id="board"></div>
+        <div class="controls">
+            <button id="reset-btn">リセット</button>
+            <button id="new-game-btn">新しいゲーム</button>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
